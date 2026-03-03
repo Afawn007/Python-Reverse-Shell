@@ -1,0 +1,13 @@
+# Python Reverse Shell (Educational Project)
+
+This project demonstrates how reverse shells work using Python sockets.
+
+️ This project is created strictly for educational purposes and should only be used in controlled environments such as personal labs or authorized testing systems.
+
+It covers:
+
+* Client-server communication
+* Command execution using subprocess
+* File transfer (upload/download)
+* Basic error handling and stability improvements
+
